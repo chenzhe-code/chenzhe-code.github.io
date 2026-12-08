@@ -7,6 +7,7 @@ pub_date:       "2026"
 abstract: >-
   We propose EKDC-Net, a lightweight framework for fine-grained tree species classification. It uses an external vision foundation model to extract class-specific features and calibrates predictions based on uncertainty at both the class and instance levels. We also introduce CU-Tree102, a benchmark dataset covering 102 tree species.
 
+cover:          assets/images/covers/EKDC-Net.png
 authors:
   - Chen Long
   - Dian Chen
