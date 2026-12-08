@@ -2,7 +2,7 @@
 title:          'The Neural City: A next-generation spatio-temporal intelligence paradigm for urban holistic governance'
 date:           2025-10-1 00:01:00 +0800
 selected:       true
-pub:            "The Innovation (IF: 25.7)"
+pub:            "The Innovation (IF: 39.5)"
 pub_date:       "2025"
 abstract: >-
   We outline Neural City to enable end-to-end urban governance, seamlessly linking raw urban data to holistic urban governance, achieving "6W+4R" governance.

@@ -2,7 +2,7 @@
 title:          'TSC-Net: a roadside tree structure parameter computation network using street-view images'
 date:           2026-3-1 00:01:00 +0800
 selected:       False
-pub:            "Geo-spatial Information Science (IF: 5.5)"
+pub:            "Geo-spatial Information Science (IF: 5.4)"
 pub_date:       "2026"
 abstract: >-
   We propose TSC-Net, an efficient end-to-end network that accurately estimates tree height and diameter from low-cost street-view images by integrating semantic and geometric cues through a decoupled dual-branch encoder and auxiliary regression tasks, significantly outperforming existing methods in both accuracy and speed.
