@@ -23,6 +23,8 @@ show_portrait: true
 portrait_url: assets/images/photos/zhechen.jpg
 
 news:
+- date: 2026/12
+  content: 'Our team won the <strong>Grand Prize</strong> in the “Lütu Cup” Forest LiDAR Data Processing Competition organized by the Digital Ecology Committee.'
 - date: 2026/07
   content: 'Our paper <strong><a href="https://doi.org/10.1016/j.inffus.2026.104593" target="_blank" rel="noopener noreferrer">Leveraging visual foundation model priors for facade parsing from street view images</a></strong> is accepted by IF.'
 - date: 2026/06
@@ -35,12 +37,16 @@ news:
   content: 'Our paper <strong><a href="https://doi.org/10.1016/j.inffus.2026.104593" target="_blank" rel="noopener noreferrer">WHU-STree: A multi-modal benchmark dataset for street tree inventory</a></strong> is accepted by ISPRS J.'
 - date: 2025/10
   content: 'Our paper <strong><a href="https://doi.org/10.1016/j.jag.2025.104907" target="_blank" rel="noopener noreferrer">A novel projection map driven multimodal fusion framework for ALS point cloud semantic segmentation</a></strong> is accepted by JAG.'
-- date: 2025/8
+- date: 2025/08
   content: 'Our paper <strong><a href="https://doi.org/10.1016/j.xinn.2025.101149" target="_blank" rel="noopener noreferrer">The Neural City: A next-generation spatio-temporal intelligence paradigm for urban holistic governance</a></strong> is accepted by The Innovation.'
 
 
 
 awards:
+- name: Grand Prize in the “Lütu Cup” Forest LiDAR Data Processing Competition organized by the Digital Ecology Committee
+  date: 2026
+- name: Second Prize for Graduate Student Academic Innovation
+  date: 2026
 - name: Innovative Poster Award at the 2nd China Conference on Spatial Information Technology
   date: 2026  
 - name: Fundamental Project for PhD student from NSFC (¥300K)
